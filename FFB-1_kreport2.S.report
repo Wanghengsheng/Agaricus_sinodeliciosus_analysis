@@ -1,0 +1,693 @@
+100.00	63668	0	R	1	root
+100.00	63668	0	R1	131567	  cellular organisms
+98.95	62998	0	D	2759	    Eukaryota
+96.70	61568	0	D1	33154	      Opisthokonta
+62.36	39702	0	K	4751	        Fungi
+60.24	38351	0	K1	451864	          Dikarya
+59.72	38021	0	P	5204	            Basidiomycota
+59.09	37620	0	P1	5302	              Agaricomycotina
+59.05	37598	0	C	155619	                Agaricomycetes
+58.49	37239	0	C1	452333	                  Agaricomycetidae
+58.38	37171	0	O	5338	                    Agaricales
+56.10	35715	0	F	5339	                      Agaricaceae
+54.09	34438	0	G	5340	                        Agaricus
+53.94	34343	34343	S	5341	                          Agaricus bisporus
+0.03	22	22	S	1550288	                          Agaricus sinodeliciosus
+0.03	19	19	S	264964	                          Agaricus macrocarpus
+0.02	12	12	S	2493754	                          Agaricus austrovinaceus
+0.02	12	12	S	2078978	                          Agaricus angusticystidiatus
+0.02	10	10	S	1843316	                          Agaricus litoraloides
+0.02	10	10	S	5343	                          Agaricus bitorquis
+0.02	10	0	G1	2630015	                          unclassified Agaricus
+0.02	10	10	S	2035931	                            Agaricus sp. 21 MH-2017
+1.77	1124	0	G	34435	                        Macrolepiota
+1.77	1124	1124	S	201232	                          Macrolepiota mastoidea
+0.13	83	0	G	37314	                        Lepiota
+0.11	72	72	S	56166	                          Lepiota cristata
+0.02	11	11	S	56164	                          Lepiota acutesquamosa
+0.05	29	0	G	2172932	                        Pseudolepiota
+0.05	29	29	S	2172933	                          Pseudolepiota zangmui
+0.03	19	0	G	330491	                        Hymenagaricus
+0.03	19	0	G1	2620235	                          unclassified Hymenagaricus
+0.03	19	19	S	2050032	                            Hymenagaricus sp. TQ-2017a
+0.02	12	0	G	68813	                        Tulostoma
+0.02	12	12	S	1810807	                          Tulostoma giovanellae
+0.02	10	0	G	34431	                        Leucocoprinus
+0.02	10	0	G1	2604025	                          unclassified Leucocoprinus
+0.02	10	10	S	1914972	                            Leucocoprinus sp.
+1.46	930	0	F	5426	                      Lycoperdaceae
+1.46	930	0	G	90676	                        Bovista
+1.46	930	930	S	330932	                          Bovista nigrescens
+0.22	141	0	F	5351	                      Tricholomataceae
+0.06	36	0	G	29882	                        Laccaria
+0.03	18	0	G1	2620704	                          unclassified Laccaria
+0.03	18	18	S	1896141	                            Laccaria sp.
+0.03	18	18	S	29883	                          Laccaria bicolor
+0.05	32	0	G	1359136	                        Dennisiomyces
+0.05	32	0	G1	2619105	                          unclassified Dennisiomyces
+0.05	32	32	S	1574144	                            Dennisiomyces sp. 2 MSG-2014
+0.03	22	0	G	1143170	                        Paralepista
+0.03	22	22	S	1144692	                          Paralepista flaccida
+0.03	19	0	F1	103193	                        unclassified Tricholomataceae
+0.03	19	19	S	353701	                          Tricholomatoid sp. C323gn
+0.02	11	0	G	238084	                        Ampulloclitocybe
+0.02	11	11	S	56467	                          Ampulloclitocybe clavipes
+0.02	11	0	G	40144	                        Tricholoma
+0.02	11	11	S	40145	                          Tricholoma matsutake
+0.02	10	0	G	144054	                        Dendrocollybia
+0.02	10	10	S	88287	                          Dendrocollybia racemosa
+0.11	72	0	F	34450	                      Cortinariaceae
+0.08	49	0	G	34451	                        Cortinarius
+0.05	30	30	S	2135297	                          Cortinarius atkinsonianus
+0.03	19	19	S	526209	                          Cortinarius barlowensis
+0.02	13	0	G	181893	                        Phaeogalera
+0.02	13	13	S	230815	                          Phaeogalera oedipus
+0.02	10	0	F1	195018	                        environmental samples
+0.02	10	10	S	228195	                          uncultured Cortinarius
+0.06	40	0	F	40562	                      Strophariaceae
+0.05	30	0	G	109632	                        Galerina
+0.05	30	30	S	249328	                          Galerina vittiformis
+0.02	10	0	G	68745	                        Stropharia
+0.02	10	10	S	68746	                          Stropharia rugosoannulata
+0.05	35	0	F	71934	                      Entolomataceae
+0.05	35	0	G	71937	                        Entoloma
+0.05	35	35	S	527405	                          Entoloma sp. 1 TM02_237
+0.04	26	0	F	41954	                      Amanitaceae
+0.04	26	0	G	41955	                        Amanita
+0.02	14	14	S	87325	                          Amanita bisporigera
+0.02	12	12	S	1004528	                          Amanita zambiana
+0.04	24	0	F	72117	                      Omphalotaceae
+0.02	14	0	G	5352	                        Lentinula
+0.02	14	14	S	5353	                          Lentinula edodes
+0.02	10	0	G	93827	                        Gymnopus
+0.02	10	10	S	206333	                          Gymnopus subnudus
+0.03	22	0	F	104366	                      Pleurotaceae
+0.03	22	0	G	5320	                        Pleurotus
+0.02	11	11	S	28995	                          Pleurotus pulmonarius
+0.02	11	0	G1	2628084	                          unclassified Pleurotus
+0.02	11	11	S	620906	                            Pleurotus sp. P425
+0.03	21	0	F	930979	                      Lyophyllaceae
+0.03	21	0	G	71927	                        Termitomyces
+0.02	11	11	S	71929	                          Termitomyces heimii
+0.02	10	0	G1	189768	                          environmental samples
+0.02	10	10	S	189767	                            uncultured Termitomyces
+0.03	20	0	F	665596	                      Inocybaceae
+0.03	20	0	G	71953	                        Inocybe
+0.02	10	10	S	165590	                          Inocybe maculata
+0.02	10	10	S	674025	                          Inocybe tarda
+0.03	18	0	F	184208	                      Psathyrellaceae
+0.03	18	0	G	184430	                        Coprinellus
+0.03	18	18	S	2082636	                          Coprinellus tardus
+0.03	17	0	F	862241	                      Physalacriaceae
+0.03	17	0	G	47424	                        Armillaria
+0.03	17	0	G1	2603270	                          unclassified Armillaria
+0.03	17	17	S	158240	                            Armillaria sp. CBS 712.87
+0.03	16	0	F	56189	                      Podaxaceae
+0.03	16	0	G	56190	                        Podaxis
+0.03	16	16	S	56191	                          Podaxis pistillaris
+0.03	16	0	F	2024004	                      Mycenaceae
+0.03	16	0	G	41247	                        Mycena
+0.03	16	16	S	153505	                          Mycena pura
+0.02	13	0	O1	230759	                      Agaricales incertae sedis
+0.02	13	0	G	1856265	                        Acanthocorticium
+0.02	13	13	S	1856266	                          Acanthocorticium brueggemannii
+0.02	13	0	F	51005	                      Hygrophoraceae
+0.02	13	0	G	71939	                        Humidicutis
+0.02	13	0	G1	2641897	                          unclassified Humidicutis
+0.02	13	13	S	1398769	                            Humidicutis sp. 3 DJL-2103
+0.02	11	0	F	5398	                      Bolbitiaceae
+0.02	11	0	F1	330803	                        environmental samples
+0.02	11	11	S	940450	                          uncultured Conocybe
+0.02	11	0	F	36657	                      Pluteaceae
+0.02	11	0	G	68743	                        Pluteus
+0.02	11	11	S	181527	                          Pluteus cervinus
+0.02	10	0	O1	178725	                      environmental samples
+0.02	10	10	S	342104	                        uncultured Agaricales
+0.07	42	0	O	68889	                    Boletales
+0.04	25	0	O1	322090	                      environmental samples
+0.04	25	25	S	335445	                        uncultured Boletaceae
+0.03	17	0	O1	227330	                      Boletineae
+0.03	17	0	F	5368	                        Boletaceae
+0.03	17	0	F1	1487595	                          Xerocomoideae
+0.03	17	0	G	285022	                            Aureoboletus
+0.03	17	17	S	1661726	                              Aureoboletus mirabilis
+0.04	26	0	O	452334	                    Atheliales
+0.04	26	0	F	80628	                      Atheliaceae
+0.04	26	0	G	467956	                        Leptosporomyces
+0.04	26	0	G1	2635014	                          unclassified Leptosporomyces
+0.04	26	26	S	2011886	                            Leptosporomyces sp.
+0.52	333	0	C1	355688	                  Agaricomycetes incertae sedis
+0.13	84	0	O	139380	                    Hymenochaetales
+0.11	72	0	F	40424	                      Hymenochaetaceae
+0.08	50	0	G	1659841	                        Tropicoporus
+0.08	50	50	S	1659895	                          Tropicoporus linteus
+0.02	12	0	G	167346	                        Fomitiporia
+0.02	12	12	S	208960	                          Fomitiporia mediterranea
+0.02	10	0	G	40470	                        Phellinus
+0.02	10	10	S	40472	                          Phellinus igniarius
+0.02	12	0	O1	227323	                      Hymenochaetales incertae sedis
+0.02	12	0	G	40451	                        Trichaptum
+0.02	12	12	S	50381	                          Trichaptum biforme
+0.10	64	0	O	36064	                    Cantharellales
+0.05	34	0	F	5250	                      Ceratobasidiaceae
+0.05	34	0	G	1322061	                        Rhizoctonia
+0.05	34	0	G1	2645889	                          unclassified Rhizoctonia
+0.03	20	20	S	1384209	                            Rhizoctonia sp. AG-Bo
+0.02	14	14	S	1384213	                            Rhizoctonia sp. CAG-1
+0.03	18	0	F	68755	                      Clavulinaceae
+0.03	18	0	G	68756	                        Clavulina
+0.03	18	18	S	104202	                          Clavulina cinerea
+0.02	12	0	G	411563	                      Minimedusa
+0.02	12	12	S	411564	                        Minimedusa polyspora
+0.10	64	0	O	5303	                    Polyporales
+0.03	18	0	F	2028212	                      Laetiporaceae
+0.03	18	0	G	81055	                        Wolfiporia
+0.03	18	18	S	81056	                          Wolfiporia cocos
+0.03	18	0	F	5317	                      Polyporaceae
+0.03	18	0	G	81049	                        Perenniporia
+0.03	18	18	S	270278	                          Perenniporia ochroleuca
+0.03	16	0	F	2028214	                      Dacryobolaceae
+0.03	16	0	G	83235	                        Postia
+0.03	16	16	S	104341	                          Postia placenta
+0.02	12	0	F	1931355	                      Irpicaceae
+0.02	12	0	G	40427	                        Ceriporia
+0.02	12	12	S	40429	                          Ceriporia purpurea
+0.07	44	0	O	452339	                    Gloeophyllales
+0.07	44	0	F	452340	                      Gloeophyllaceae
+0.07	44	0	G	40443	                        Gloeophyllum
+0.07	44	44	S	104355	                          Gloeophyllum trabeum
+0.04	28	0	O	452338	                    Corticiales
+0.02	15	0	F	5304	                      Corticiaceae
+0.02	15	0	G	68802	                        Hyphodontia
+0.02	15	15	S	139150	                          Hyphodontia crustosa
+0.02	13	0	O1	1344078	                      Corticiales incertae sedis
+0.02	13	0	G	154566	                        Marchandiomyces
+0.02	13	13	S	271885	                          Marchandiomyces lignicola
+0.03	17	0	O	56487	                    Thelephorales
+0.03	17	0	F	56488	                      Thelephoraceae
+0.03	17	0	F1	178731	                        environmental samples
+0.03	17	17	S	246176	                          uncultured Tomentella
+0.03	17	0	O	452342	                    Russulales
+0.03	17	0	F	5401	                      Russulaceae
+0.03	17	0	G	34444	                        Lactarius
+0.03	17	17	S	1886493	                          Lactarius sp. (in: Russulaceae)
+0.02	15	0	O	297313	                    Sebacinales
+0.02	15	0	O1	316514	                      environmental samples
+0.02	15	15	S	366502	                        uncultured Sebacinales
+0.04	26	0	C1	218465	                  environmental samples
+0.04	26	26	S	253819	                    uncultured Agaricomycetes
+0.03	22	0	C	155616	                Tremellomycetes
+0.03	22	0	O	5234	                  Tremellales
+0.03	22	0	F	1884633	                    Cryptococcaceae
+0.03	22	0	G	5206	                      Cryptococcus
+0.02	12	0	G1	1897064	                        Cryptococcus neoformans species complex
+0.02	12	12	S	5207	                          Cryptococcus neoformans
+0.02	10	0	G1	1884637	                        Cryptococcus gattii species complex
+0.02	10	10	S	1859096	                          Cryptococcus gattii VGII
+0.61	390	0	P1	136247	              environmental samples
+0.61	390	390	S	175244	                uncultured Basidiomycota
+0.02	11	0	P1	29000	              Pucciniomycotina
+0.02	11	0	C	162484	                Pucciniomycetes
+0.02	11	0	O	5258	                  Pucciniales
+0.02	11	0	F	5262	                    Pucciniaceae
+0.02	11	0	G	5296	                      Puccinia
+0.02	11	11	S	1413781	                        Puccinia komarovii
+0.52	330	0	P	4890	            Ascomycota
+0.45	288	0	P1	716545	              saccharomyceta
+0.31	198	0	P2	147538	                Pezizomycotina
+0.31	198	0	P3	716546	                  leotiomyceta
+0.14	91	0	P4	715989	                    sordariomyceta
+0.13	80	0	C	147550	                      Sordariomycetes
+0.11	69	0	C1	222543	                        Hypocreomycetidae
+0.07	45	0	O	1028384	                          Glomerellales
+0.05	33	0	F	681950	                            Glomerellaceae
+0.05	33	0	G	5455	                              Colletotrichum
+0.05	33	33	S	80884	                                Colletotrichum higginsianum
+0.02	12	0	F	1033978	                            Plectosphaerellaceae
+0.02	12	0	G	1036719	                              Verticillium
+0.02	12	12	S	27337	                                Verticillium dahliae
+0.04	24	0	O	5125	                          Hypocreales
+0.04	24	0	F	474942	                            Ophiocordycipitaceae
+0.04	24	0	G	474995	                              Ophiocordyceps
+0.04	24	24	S	268505	                                Ophiocordyceps unilateralis
+0.02	11	0	C1	222544	                        Sordariomycetidae
+0.02	11	0	O	5139	                          Sordariales
+0.02	11	0	F	5148	                            Sordariaceae
+0.02	11	0	G	5140	                              Neurospora
+0.02	11	11	S	5141	                                Neurospora crassa
+0.02	11	0	C	147548	                      Leotiomycetes
+0.02	11	0	O	5120	                        Erysiphales
+0.02	11	0	F	34371	                          Erysiphaceae
+0.02	11	0	G	34372	                            Blumeria
+0.02	11	11	S	34373	                              Blumeria graminis
+0.09	56	0	P4	715962	                    dothideomyceta
+0.09	56	0	C	147541	                      Dothideomycetes
+0.07	46	0	C1	451868	                        Pleosporomycetidae
+0.07	46	0	O	92860	                          Pleosporales
+0.07	46	0	O1	715340	                            Pleosporineae
+0.04	26	0	F	34374	                              Leptosphaeriaceae
+0.04	26	0	G	5021	                                Leptosphaeria
+0.04	26	0	G1	220671	                                  Leptosphaeria maculans species complex
+0.02	15	15	S	5022	                                    Leptosphaeria maculans
+0.02	11	11	S	220672	                                    Leptosphaeria biglobosa
+0.03	20	0	F	5020	                              Phaeosphaeriaceae
+0.03	20	0	G	1351751	                                Parastagonospora
+0.03	20	20	S	13684	                                  Parastagonospora nodorum
+0.02	10	0	C1	451867	                        Dothideomycetidae
+0.02	10	0	O	134362	                          Capnodiales
+0.02	10	0	F	62133	                            Capnodiaceae
+0.02	10	0	G	1356571	                              Conidiocarpus
+0.02	10	10	S	1356572	                                Conidiocarpus caucasicus
+0.04	26	0	C	147545	                    Eurotiomycetes
+0.04	26	0	C1	451871	                      Eurotiomycetidae
+0.04	26	0	O	5042	                        Eurotiales
+0.04	26	0	F	1131492	                          Aspergillaceae
+0.02	15	0	G	5052	                            Aspergillus
+0.02	15	15	S	51019	                              Aspergillus heteromorphus
+0.02	11	0	G	5073	                            Penicillium
+0.02	11	0	G1	254878	                              Penicillium chrysogenum species complex
+0.02	11	11	S	1108849	                                Penicillium rubens
+0.04	25	0	C	147547	                    Lecanoromycetes
+0.04	25	0	C1	1520881	                      OSLEUM clade
+0.04	25	0	C2	388435	                        Lecanoromycetidae
+0.02	15	0	C3	388436	                          Lecanoromycetidae incertae sedis
+0.02	15	0	F	291600	                            Phlyctidaceae
+0.02	15	0	G	318740	                              Phlyctis
+0.02	15	15	S	1983619	                                Phlyctis boliviensis
+0.02	10	0	O	388450	                          Peltigerales
+0.02	10	0	O1	157824	                            Peltigerineae
+0.02	10	0	F	129109	                              Lobariaceae
+0.02	10	0	G	63752	                                Lobaria
+0.02	10	10	S	176461	                                  Lobaria scrobiculata
+0.14	90	0	P2	147537	                Saccharomycotina
+0.14	90	0	C	4891	                  Saccharomycetes
+0.14	90	0	O	4892	                    Saccharomycetales
+0.06	36	0	F	766764	                      Debaryomycetaceae
+0.06	36	0	G	766748	                        Babjeviella
+0.06	36	36	S	45609	                          Babjeviella inositovora
+0.04	27	0	F	27319	                      Metschnikowiaceae
+0.04	27	0	G	36910	                        Clavispora
+0.04	27	0	G1	1540022	                          Clavispora/Candida clade
+0.04	27	27	S	498019	                            [Candida] auris
+0.03	16	0	F	1156497	                      Pichiaceae
+0.03	16	0	G	4919	                        Pichia
+0.03	16	16	S	4909	                          Pichia kudriavzevii
+0.02	11	0	F	4893	                      Saccharomycetaceae
+0.02	11	0	G	4910	                        Kluyveromyces
+0.02	11	11	S	4911	                          Kluyveromyces marxianus
+0.04	23	0	P1	136265	              environmental samples
+0.04	23	23	S	175243	                uncultured Ascomycota
+0.03	19	0	P1	451866	              Taphrinomycotina
+0.03	19	0	C	147554	                Schizosaccharomycetes
+0.03	19	0	O	34346	                  Schizosaccharomycetales
+0.03	19	0	F	4894	                    Schizosaccharomycetaceae
+0.03	19	0	G	4895	                      Schizosaccharomyces
+0.03	19	19	S	4897	                        Schizosaccharomyces japonicus
+2.02	1288	0	K1	57731	          environmental samples
+2.02	1288	1288	S	175245	            uncultured fungus
+0.08	51	0	K1	112252	          Fungi incertae sedis
+0.08	51	0	P	1913637	            Mucoromycota
+0.05	34	0	P1	214504	              Glomeromycotina
+0.03	19	0	C	214506	                Glomeromycetes
+0.03	19	0	O	36750	                  Glomerales
+0.03	19	0	F	36751	                    Glomeraceae
+0.03	19	0	F1	231054	                      environmental samples
+0.03	19	19	S	231055	                        uncultured Glomus
+0.02	15	0	P2	241592	                environmental samples
+0.02	15	15	S	241622	                  uncultured Glomeromycotina
+0.03	17	0	P1	1137986	              Mortierellomycotina
+0.03	17	0	C	2212732	                Mortierellomycetes
+0.03	17	0	O	214503	                  Mortierellales
+0.03	17	0	F	4854	                    Mortierellaceae
+0.03	17	0	G	4855	                      Mortierella
+0.03	17	17	S	310910	                        Mortierella elongata
+0.02	12	0	K1	89443	          unclassified Fungi
+0.02	12	12	S	1709941	            fungal sp.
+34.34	21866	0	K	33208	        Metazoa
+34.34	21866	0	K1	6072	          Eumetazoa
+34.34	21866	0	K2	33213	            Bilateria
+34.02	21660	0	K3	33511	              Deuterostomia
+34.02	21660	0	P	7711	                Chordata
+34.02	21660	0	P1	89593	                  Craniata
+34.02	21660	0	P2	7742	                    Vertebrata
+34.02	21660	0	P3	7776	                      Gnathostomata
+34.02	21660	0	P4	117570	                        Teleostomi
+34.02	21660	0	P5	117571	                          Euteleostomi
+33.67	21434	0	P6	8287	                            Sarcopterygii
+33.67	21434	0	P7	1338369	                              Dipnotetrapodomorpha
+33.67	21434	0	P8	32523	                                Tetrapoda
+33.64	21421	0	P9	32524	                                  Amniota
+33.62	21405	0	C	40674	                                    Mammalia
+33.62	21405	0	C1	32525	                                      Theria
+33.59	21388	0	C2	9347	                                        Eutheria
+33.59	21388	0	C3	1437010	                                          Boreoeutheria
+33.58	21377	0	C4	314146	                                            Euarchontoglires
+33.51	21334	0	O	9443	                                              Primates
+33.51	21334	0	O1	376913	                                                Haplorrhini
+33.51	21334	0	O2	314293	                                                  Simiiformes
+33.51	21334	0	O3	9526	                                                    Catarrhini
+33.51	21334	0	O4	314295	                                                      Hominoidea
+33.51	21334	0	F	9604	                                                        Hominidae
+33.51	21334	0	F1	207598	                                                          Homininae
+33.51	21334	0	G	9605	                                                            Homo
+33.51	21334	21334	S	9606	                                                              Homo sapiens
+0.07	43	0	C5	314147	                                              Glires
+0.07	43	0	O	9989	                                                Rodentia
+0.07	43	0	O1	1963758	                                                  Myomorpha
+0.07	43	0	O2	337687	                                                    Muroidea
+0.07	43	0	F	10066	                                                      Muridae
+0.07	43	0	F1	39107	                                                        Murinae
+0.07	43	0	G	10088	                                                          Mus
+0.07	43	0	G1	862507	                                                            Mus
+0.07	43	43	S	10090	                                                              Mus musculus
+0.02	11	0	C4	314145	                                            Laurasiatheria
+0.02	11	0	O	91561	                                              Artiodactyla
+0.02	11	0	O1	35497	                                                Suina
+0.02	11	0	F	9821	                                                  Suidae
+0.02	11	0	G	9822	                                                    Sus
+0.02	11	11	S	9823	                                                      Sus scrofa
+0.03	17	0	C2	9263	                                        Metatheria
+0.03	17	0	O	38605	                                          Didelphimorphia
+0.03	17	0	F	9265	                                            Didelphidae
+0.03	17	0	F1	126287	                                              Didelphinae
+0.03	17	0	G	13615	                                                Monodelphis
+0.03	17	17	S	13616	                                                  Monodelphis domestica
+0.03	16	0	P10	8457	                                    Sauropsida
+0.03	16	0	P11	32561	                                      Sauria
+0.03	16	0	P12	1329799	                                        Archelosauria
+0.03	16	0	P13	8492	                                          Archosauria
+0.03	16	0	P14	436486	                                            Dinosauria
+0.03	16	0	P15	436489	                                              Saurischia
+0.03	16	0	P16	436491	                                                Theropoda
+0.03	16	0	P17	436492	                                                  Coelurosauria
+0.03	16	0	C	8782	                                                    Aves
+0.03	16	0	C1	8783	                                                      Palaeognathae
+0.03	16	0	O	8819	                                                        Apterygiformes
+0.03	16	0	F	8820	                                                          Apterygidae
+0.03	16	0	G	8821	                                                            Apteryx
+0.03	16	16	S	8822	                                                              Apteryx australis
+0.02	13	0	C	8292	                                  Amphibia
+0.02	13	0	O	8445	                                    Gymnophiona
+0.02	13	0	F	1277737	                                      Siphonopidae
+0.02	13	0	G	264009	                                        Microcaecilia
+0.02	13	13	S	1415580	                                          Microcaecilia unicolor
+0.35	226	0	P6	7898	                            Actinopterygii
+0.35	226	0	C	186623	                              Actinopteri
+0.35	226	0	C1	41665	                                Neopterygii
+0.35	226	0	C2	32443	                                  Teleostei
+0.35	226	0	C3	1489341	                                    Osteoglossocephalai
+0.35	226	0	C4	186625	                                      Clupeocephala
+0.35	226	0	C5	1489388	                                        Euteleosteomorpha
+0.32	204	0	C6	123365	                                          Neoteleostei
+0.32	204	0	C7	123366	                                            Eurypterygia
+0.32	204	0	C8	123367	                                              Ctenosquamata
+0.32	204	0	C9	123368	                                                Acanthomorphata
+0.32	204	0	C10	123369	                                                  Euacanthomorphacea
+0.32	204	0	C11	1489872	                                                    Percomorphaceae
+0.21	135	0	C12	1489908	                                                      Ovalentaria
+0.15	98	0	C13	1489920	                                                        Blenniimorphae
+0.15	98	0	O	1489921	                                                          Blenniiformes
+0.15	98	0	O1	56717	                                                            Blennioidei
+0.15	98	0	F	56718	                                                              Blenniidae
+0.15	98	0	F1	703913	                                                                Salariinae
+0.15	98	0	G	94311	                                                                  Salarias
+0.15	98	98	S	181472	                                                                    Salarias fasciatus
+0.06	37	0	C13	1489913	                                                        Atherinomorphae
+0.06	37	0	O	76071	                                                          Beloniformes
+0.06	37	0	O1	28781	                                                            Adrianichthyoidei
+0.06	37	0	F	47757	                                                              Adrianichthyidae
+0.06	37	0	F1	8088	                                                                Oryziinae
+0.06	37	0	G	8089	                                                                  Oryzias
+0.06	37	37	S	8090	                                                                    Oryzias latipes
+0.09	55	0	C12	1489904	                                                      Carangaria
+0.09	55	0	O	8252	                                                        Pleuronectiformes
+0.09	55	0	O1	30942	                                                          Pleuronectoidei
+0.09	55	0	F	30947	                                                            Cynoglossidae
+0.09	55	0	F1	603456	                                                              Cynoglossinae
+0.09	55	0	G	106173	                                                                Cynoglossus
+0.09	55	55	S	244447	                                                                  Cynoglossus semilaevis
+0.02	14	0	C12	1489874	                                                      Batrachoidaria
+0.02	14	0	O	8064	                                                        Batrachoidiformes
+0.02	14	0	F	8065	                                                          Batrachoididae
+0.02	14	0	F1	390319	                                                            Thalassophyrininae
+0.02	14	0	G	289381	                                                              Thalassophryne
+0.02	14	14	S	390379	                                                                Thalassophryne amazonica
+0.03	22	0	C6	41705	                                          Protacanthopterygii
+0.03	22	0	O	8006	                                            Salmoniformes
+0.03	22	0	F	8015	                                              Salmonidae
+0.03	22	0	F1	504568	                                                Salmoninae
+0.03	22	0	G	8028	                                                  Salmo
+0.03	22	22	S	8032	                                                    Salmo trutta
+0.30	194	0	K3	33317	              Protostomia
+0.19	120	0	K4	1206794	                Ecdysozoa
+0.19	120	0	K5	88770	                  Panarthropoda
+0.19	120	0	P	6656	                    Arthropoda
+0.19	120	0	P1	197563	                      Mandibulata
+0.19	120	0	P2	197562	                        Pancrustacea
+0.16	104	0	P3	6960	                          Hexapoda
+0.16	104	0	C	50557	                            Insecta
+0.16	104	0	C1	85512	                              Dicondylia
+0.16	104	0	C2	7496	                                Pterygota
+0.16	104	0	C3	33340	                                  Neoptera
+0.16	104	0	C4	33392	                                    Holometabola
+0.11	67	0	O	7147	                                      Diptera
+0.11	67	0	O1	7203	                                        Brachycera
+0.11	67	0	O2	43733	                                          Muscomorpha
+0.11	67	0	O3	480118	                                            Eremoneura
+0.11	67	0	O4	480117	                                              Cyclorrhapha
+0.11	67	0	O5	43738	                                                Schizophora
+0.11	67	0	O6	43741	                                                  Acalyptratae
+0.09	56	0	O7	43746	                                                    Ephydroidea
+0.09	56	0	F	7214	                                                      Drosophilidae
+0.09	56	0	F1	43845	                                                        Drosophilinae
+0.09	56	0	F2	46877	                                                          Drosophilini
+0.09	56	0	G	7215	                                                            Drosophila
+0.06	41	0	G1	32281	                                                              Drosophila
+0.06	41	0	G2	32321	                                                                repleta group
+0.06	41	0	G3	40364	                                                                  hydei subgroup
+0.06	41	41	S	7224	                                                                    Drosophila hydei
+0.02	15	0	G1	32341	                                                              Sophophora
+0.02	15	0	G2	32346	                                                                melanogaster group
+0.02	15	0	G3	32351	                                                                  melanogaster subgroup
+0.02	15	15	S	7240	                                                                    Drosophila simulans
+0.02	11	0	O7	43752	                                                    Tephritoidea
+0.02	11	0	F	7211	                                                      Tephritidae
+0.02	11	0	F1	164860	                                                        Dacinae
+0.02	11	0	F2	164862	                                                          Ceratitidini
+0.02	11	0	G	7212	                                                            Ceratitis
+0.02	11	0	G1	474492	                                                              Ceratitis
+0.02	11	11	S	7213	                                                                Ceratitis capitata
+0.06	37	0	O	7399	                                      Hymenoptera
+0.06	37	0	O1	7400	                                        Apocrita
+0.06	37	0	O2	7434	                                          Aculeata
+0.06	37	0	O3	34735	                                            Apoidea
+0.06	37	0	F	124286	                                              Megachilidae
+0.06	37	0	F1	156330	                                                Megachilinae
+0.06	37	0	F2	156332	                                                  Osmiini
+0.06	37	0	G	124287	                                                    Osmia
+0.06	37	37	S	1437190	                                                      Osmia bicornis
+0.03	16	0	P3	6657	                          Crustacea
+0.03	16	0	P4	2172821	                            Multicrustacea
+0.03	16	0	C	6681	                              Malacostraca
+0.03	16	0	C1	72041	                                Eumalacostraca
+0.03	16	0	C2	6682	                                  Eucarida
+0.03	16	0	O	6683	                                    Decapoda
+0.03	16	0	O1	6684	                                      Dendrobranchiata
+0.03	16	0	O2	111520	                                        Penaeoidea
+0.03	16	0	F	6685	                                          Penaeidae
+0.03	16	0	G	133894	                                            Penaeus
+0.03	16	16	S	6689	                                              Penaeus vannamei
+0.12	74	0	K4	1206795	                Lophotrochozoa
+0.12	74	0	P	10190	                  Rotifera
+0.12	74	0	C	44578	                    Bdelloidea
+0.08	52	0	O	104779	                      Adinetida
+0.08	52	0	F	104780	                        Adinetidae
+0.08	52	0	G	104781	                          Adineta
+0.06	38	38	S	104782	                            Adineta vaga
+0.02	14	14	S	1813165	                            Adineta vaga complex sp. B JFF-2016
+0.02	12	0	O	104783	                      Philodinida
+0.02	12	0	F	44580	                        Philodinidae
+0.02	12	0	G	44581	                          Philodina
+0.02	12	12	S	96448	                            Philodina roseola
+0.02	10	0	G	231623	                      Rotaria
+0.02	10	10	S	392034	                        Rotaria tardigrada
+0.02	12	0	P	6157	              Platyhelminthes
+0.02	12	0	C	6199	                Cestoda
+0.02	12	0	C1	6200	                  Eucestoda
+0.02	12	0	O	1224679	                    Diphyllobothriidea
+0.02	12	0	F	28843	                      Diphyllobothriidae
+0.02	12	0	G	46580	                        Spirometra
+0.02	12	12	S	99802	                          Spirometra erinaceieuropaei
+1.50	954	0	D1	61964	      environmental samples
+1.41	897	897	S	100272	        uncultured eukaryote
+0.05	31	31	S	203449	        uncultured marine eukaryote
+0.02	13	13	S	193323	        uncultured rumen protozoa
+0.02	13	13	S	342097	        uncultured soil eukaryote
+0.71	450	0	K	33090	      Viridiplantae
+0.71	450	0	P	35493	        Streptophyta
+0.71	450	0	P1	131221	          Streptophytina
+0.71	450	0	P2	3193	            Embryophyta
+0.71	450	0	P3	58023	              Tracheophyta
+0.71	450	0	P4	78536	                Euphyllophyta
+0.71	450	0	P5	58024	                  Spermatophyta
+0.71	450	0	P6	3398	                    Magnoliopsida
+0.66	423	0	P7	1437183	                      Mesangiospermae
+0.39	248	0	C	4447	                        Liliopsida
+0.39	248	0	C1	1437197	                          Petrosaviidae
+0.39	248	0	C2	4734	                            commelinids
+0.39	248	0	O	38820	                              Poales
+0.39	248	0	F	4479	                                Poaceae
+0.37	234	0	F1	359160	                                  BOP clade
+0.35	222	0	F2	147367	                                    Oryzoideae
+0.35	222	0	F3	147380	                                      Oryzeae
+0.35	222	0	F4	1648021	                                        Oryzinae
+0.35	222	0	G	4527	                                          Oryza
+0.35	222	222	S	4530	                                            Oryza sativa
+0.02	12	0	F2	147368	                                    Pooideae
+0.02	12	0	F3	1648038	                                      Triticodae
+0.02	12	0	F4	147389	                                        Triticeae
+0.02	12	0	F5	1648017	                                          Hordeinae
+0.02	12	0	G	4512	                                            Hordeum
+0.02	12	12	S	4513	                                              Hordeum vulgare
+0.02	14	0	F1	147370	                                  PACMAD clade
+0.02	14	0	F2	147369	                                    Panicoideae
+0.02	14	0	F3	1648033	                                      Andropogonodae
+0.02	14	0	F4	147429	                                        Andropogoneae
+0.02	14	0	F5	1648029	                                          Tripsacinae
+0.02	14	0	G	4575	                                            Zea
+0.02	14	14	S	4577	                                              Zea mays
+0.27	175	0	P8	71240	                        eudicotyledons
+0.27	175	0	P9	91827	                          Gunneridae
+0.27	175	0	P10	1437201	                            Pentapetalae
+0.22	141	0	P11	71275	                              rosids
+0.13	81	0	P12	91836	                                malvids
+0.11	69	0	O	3699	                                  Brassicales
+0.11	69	0	F	3700	                                    Brassicaceae
+0.11	69	0	F1	981071	                                      Brassiceae
+0.11	69	0	G	3705	                                        Brassica
+0.08	51	51	S	3711	                                          Brassica rapa
+0.03	18	18	S	3712	                                          Brassica oleracea
+0.02	12	0	O	41938	                                  Malvales
+0.02	12	0	F	3629	                                    Malvaceae
+0.02	12	0	F1	214907	                                      Malvoideae
+0.02	12	0	G	3633	                                        Gossypium
+0.02	12	12	S	29730	                                          Gossypium raimondii
+0.09	60	0	P12	91835	                                fabids
+0.06	36	0	O	72025	                                  Fabales
+0.06	36	0	F	3803	                                    Fabaceae
+0.06	36	0	F1	3814	                                      Papilionoideae
+0.06	36	0	F2	2231393	                                        50 kb inversion clade
+0.03	21	0	F3	2231382	                                          NPAAA clade
+0.03	21	0	F4	2233855	                                            indigoferoid/millettioid clade
+0.03	21	0	F5	163735	                                              Phaseoleae
+0.03	21	0	G	3913	                                                Vigna
+0.03	21	21	S	3914	                                                  Vigna angularis
+0.02	15	0	F3	2231384	                                          genistoids sensu lato
+0.02	15	0	F4	2231385	                                            core genistoids
+0.02	15	0	F5	163729	                                              Genisteae
+0.02	15	0	G	3869	                                                Lupinus
+0.02	15	15	S	3871	                                                  Lupinus angustifolius
+0.02	14	0	O	3646	                                  Malpighiales
+0.02	14	0	F	4004	                                    Linaceae
+0.02	14	0	G	4005	                                      Linum
+0.02	14	14	S	4006	                                        Linum usitatissimum
+0.02	10	0	O	71239	                                  Cucurbitales
+0.02	10	0	F	3650	                                    Cucurbitaceae
+0.02	10	0	F1	1003878	                                      Cucurbiteae
+0.02	10	0	G	3660	                                        Cucurbita
+0.02	10	10	S	3661	                                          Cucurbita maxima
+0.04	23	0	P11	71274	                              asterids
+0.04	23	0	O	41945	                                Ericales
+0.04	23	0	F	27065	                                  Theaceae
+0.04	23	0	G	4441	                                    Camellia
+0.04	23	23	S	4442	                                      Camellia sinensis
+0.02	11	0	O	3524	                              Caryophyllales
+0.02	11	0	F	1804623	                                Chenopodiaceae
+0.02	11	0	F1	1804621	                                  Betoideae
+0.02	11	0	G	3554	                                    Beta
+0.02	11	11	S	161934	                                      Beta vulgaris
+0.04	27	0	O	261007	                      Nymphaeales
+0.04	27	0	F	4410	                        Nymphaeaceae
+0.04	27	0	G	4418	                          Nymphaea
+0.04	27	27	S	210225	                            Nymphaea colorata
+0.04	26	0	P	33682	      Euglenozoa
+0.04	26	0	O	5653	        Kinetoplastida
+0.04	26	0	F	5654	          Trypanosomatidae
+0.04	26	0	G	5690	            Trypanosoma
+0.04	26	0	G1	47570	              Schizotrypanum
+0.04	26	26	S	5693	                Trypanosoma cruzi
+1.05	670	0	D	2	    Bacteria
+0.64	410	0	D1	1783272	      Terrabacteria group
+0.49	315	0	P	201174	        Actinobacteria
+0.49	315	0	C	1760	          Actinobacteria
+0.20	126	0	O	85009	            Propionibacteriales
+0.18	112	0	F	31957	              Propionibacteriaceae
+0.18	112	0	G	72763	                Tessaracoccus
+0.08	52	52	S	1610493	                  Tessaracoccus flavus
+0.04	28	28	S	1332264	                  Tessaracoccus aquimaris
+0.03	20	20	S	2161816	                  Tessaracoccus timonensis
+0.02	12	12	S	399497	                  Tessaracoccus flavescens
+0.02	14	0	F	85015	              Nocardioidaceae
+0.02	14	0	G	117156	                Actinopolymorpha
+0.02	14	14	S	117157	                  Actinopolymorpha singaporensis
+0.19	123	0	O	85007	            Corynebacteriales
+0.16	105	0	F	1653	              Corynebacteriaceae
+0.16	105	0	G	1716	                Corynebacterium
+0.10	66	66	S	1725	                  Corynebacterium xerosis
+0.03	16	16	S	1862358	                  Corynebacterium choanis
+0.02	12	12	S	89154	                  Corynebacterium terpenotabidum
+0.02	11	11	S	349751	                  Corynebacterium marinum
+0.03	18	0	F	85029	              Dietziaceae
+0.03	18	0	G	37914	                Dietzia
+0.03	18	0	G1	2617939	                  unclassified Dietzia
+0.03	18	18	S	2052657	                    Dietzia sp. JS16-p6b
+0.10	66	0	O	85006	            Micrococcales
+0.06	37	0	F	85020	              Dermabacteraceae
+0.06	37	0	G	43668	                Brachybacterium
+0.04	24	24	S	556288	                  Brachybacterium saurashtrense
+0.02	13	0	G1	2623841	                  unclassified Brachybacterium
+0.02	13	13	S	2017485	                    Brachybacterium sp. VR2415
+0.03	17	0	F	1268	              Micrococcaceae
+0.03	17	0	G	1742989	                Glutamicibacter
+0.03	17	17	S	1933880	                  Glutamicibacter halophytocola
+0.02	12	0	F	85021	              Intrasporangiaceae
+0.02	12	0	G	53457	                Janibacter
+0.02	12	12	S	857417	                  Janibacter indicus
+0.11	72	0	P	1239	        Firmicutes
+0.10	61	0	C	91061	          Bacilli
+0.10	61	0	O	1385	            Bacillales
+0.10	61	0	F	90964	              Staphylococcaceae
+0.10	61	0	G	227979	                Jeotgalicoccus
+0.10	61	61	S	1461582	                  Jeotgalicoccus saudimassiliensis
+0.02	11	0	C	186801	          Clostridia
+0.02	11	0	O	186802	            Clostridiales
+0.02	11	0	F	2304686	              Hungateiclostridiaceae
+0.02	11	0	G	236752	                Fastidiosipila
+0.02	11	11	S	236753	                  Fastidiosipila sanguinis
+0.02	12	0	P	1297	        Deinococcus-Thermus
+0.02	12	0	C	188787	          Deinococci
+0.02	12	0	O	118964	            Deinococcales
+0.02	12	0	F	332247	              Trueperaceae
+0.02	12	0	G	332248	                Truepera
+0.02	12	12	S	332249	                  Truepera radiovictrix
+0.02	11	0	D2	1798711	        Cyanobacteria/Melainabacteria group
+0.02	11	0	P	1117	          Cyanobacteria
+0.02	11	0	O	1890505	            Chroococcidiopsidales
+0.02	11	0	F	1890528	              Chroococcidiopsidaceae
+0.02	11	0	G	54298	                Chroococcidiopsis
+0.02	11	0	G1	259956	                  environmental samples
+0.02	11	11	S	259957	                    uncultured Chroococcidiopsis sp.
+0.37	238	0	D1	48479	      environmental samples
+0.37	238	238	S	77133	        uncultured bacterium
+0.02	12	0	P	1224	      Proteobacteria
+0.02	12	0	C	1236	        Gammaproteobacteria
+0.02	12	0	O	135614	          Xanthomonadales
+0.02	12	0	F	32033	            Xanthomonadaceae
+0.02	12	0	G	83614	              Luteimonas
+0.02	12	0	G1	2629088	                unclassified Luteimonas
+0.02	12	12	S	1896164	                  Luteimonas sp. JM171
+0.02	10	0	D1	2323	      unclassified Bacteria
+0.02	10	0	D2	1783234	        Bacteria candidate phyla
+0.02	10	0	P	95818	          Candidatus Saccharibacteria
+0.02	10	0	P1	1895827	            unclassified Saccharibacteria
+0.02	10	10	S	2026720	              Candidatus Saccharibacteria bacterium

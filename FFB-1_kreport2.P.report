@@ -1,0 +1,56 @@
+100.00	103344	0	R	1	root
+100.00	103344	0	R1	131567	  cellular organisms
+98.16	101444	0	D	2759	    Eukaryota
+97.07	100320	0	D1	33154	      Opisthokonta
+74.60	77092	0	K	4751	        Fungi
+74.41	76894	0	K1	451864	          Dikarya
+72.98	75418	75418	P	5204	            Basidiomycota
+1.43	1476	1476	P	4890	            Ascomycota
+0.19	198	0	K1	112252	          Fungi incertae sedis
+0.13	130	130	P	1913637	            Mucoromycota
+0.05	51	0	P	4761	            Chytridiomycota
+0.02	17	17	P	1913638	            Zoopagomycota
+22.48	23228	0	K	33208	        Metazoa
+22.46	23210	0	K1	6072	          Eumetazoa
+22.36	23111	0	K2	33213	            Bilateria
+21.61	22337	0	K3	33511	              Deuterostomia
+21.61	22337	22337	P	7711	                Chordata
+0.69	710	0	K3	33317	              Protostomia
+0.46	478	0	K4	1206794	                Ecdysozoa
+0.44	458	0	K5	88770	                  Panarthropoda
+0.44	458	458	P	6656	                    Arthropoda
+0.02	20	0	P	6231	                  Nematoda
+0.22	232	0	K4	1206795	                Lophotrochozoa
+0.16	161	0	P	10190	                  Rotifera
+0.04	44	0	P	6447	                  Mollusca
+0.02	16	0	P	6340	                  Annelida
+0.01	11	0	P	33313	                  Gastrotricha
+0.04	45	0	P	6157	              Platyhelminthes
+0.02	19	19	P	1312402	              Xenacoelomorpha
+0.10	99	0	P	6073	            Cnidaria
+0.02	18	0	P	6040	          Porifera
+1.02	1056	0	K	33090	      Viridiplantae
+0.99	1024	1024	P	35493	        Streptophyta
+0.03	32	0	P	3041	        Chlorophyta
+0.03	36	0	D1	33630	      Alveolata
+0.03	26	0	P	5794	        Apicomplexa
+0.01	10	10	P	5878	        Ciliophora
+0.03	32	0	P	33682	      Euglenozoa
+1.84	1900	0	D	2	    Bacteria
+1.62	1671	0	D1	1783272	      Terrabacteria group
+1.19	1232	0	P	201174	        Actinobacteria
+0.29	303	0	P	1239	        Firmicutes
+0.09	90	0	D2	1798711	        Cyanobacteria/Melainabacteria group
+0.09	90	0	P	1117	          Cyanobacteria
+0.02	22	0	P	1297	        Deinococcus-Thermus
+0.01	13	0	P	544448	        Tenericutes
+0.01	11	0	P	200795	        Chloroflexi
+0.14	145	0	P	1224	      Proteobacteria
+0.05	54	0	D1	1783270	      FCB group
+0.05	54	0	D2	68336	        Bacteroidetes/Chlorobi group
+0.05	54	0	P	976	          Bacteroidetes
+0.02	20	0	D1	1783257	      PVC group
+0.02	20	0	P	203682	        Planctomycetes
+0.01	10	0	D1	2323	      unclassified Bacteria
+0.01	10	0	D2	1783234	        Bacteria candidate phyla
+0.01	10	10	P	95818	          Candidatus Saccharibacteria
