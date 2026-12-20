@@ -1,0 +1,80 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Agaricus bisporus	5341	S	29712	0	29712	0.39401
+Agaricus sinodeliciosus	1550288	S	24	0	24	0.00032
+Agaricus macrocarpus	264964	S	15	0	15	0.00020
+Agaricus austrovinaceus	2493754	S	10	0	10	0.00013
+Agaricus xanthodermus	83518	S	10	0	10	0.00013
+Macrolepiota mastoidea	201232	S	397	0	397	0.00526
+Lepiota cristata	56166	S	27	0	27	0.00036
+Pseudolepiota zangmui	2172933	S	26	0	26	0.00034
+Hymenagaricus sp. TQ-2017a	2050032	S	13	0	13	0.00017
+Bovista nigrescens	330932	S	590	0	590	0.00782
+Laccaria sp.	1896141	S	21	0	21	0.00028
+Laccaria bicolor	29883	S	18	0	18	0.00024
+Dennisiomyces sp. 2 MSG-2014	1574144	S	19	0	19	0.00025
+Tricholomatoid sp. C323gn	353701	S	10	0	10	0.00013
+Inocybe turbata	1987553	S	14	0	14	0.00019
+Inocybe maculata	165590	S	13	0	13	0.00017
+Inocybe tarda	674025	S	11	0	11	0.00015
+Cortinarius atkinsonianus	2135297	S	14	0	14	0.00019
+Cortinarius barlowensis	526209	S	12	0	12	0.00016
+uncultured Cortinarius	228195	S	12	0	12	0.00016
+Hypsizygus marmoreus	39966	S	13	0	13	0.00017
+Galerina vittiformis	249328	S	13	0	13	0.00017
+Coprinellus tardus	2082636	S	11	0	11	0.00015
+Armillaria sp. CBS 712.87	158240	S	15	0	15	0.00020
+Entoloma sp. 1 TM02_237	527405	S	18	0	18	0.00024
+uncultured Boletaceae	335445	S	23	0	23	0.00030
+Perenniporia ochroleuca	270278	S	15	0	15	0.00020
+Ceriporia purpurea	40429	S	10	0	10	0.00013
+Tropicoporus linteus	1659895	S	84	0	84	0.00111
+Phellinus igniarius	40472	S	13	0	13	0.00017
+Paratrichaptum accuratum	2654196	S	50	0	50	0.00066
+Trichaptum biforme	50381	S	14	0	14	0.00019
+Hyphodontia crustosa	139150	S	10	0	10	0.00013
+Gloeophyllum trabeum	104355	S	16	0	16	0.00021
+uncultured Sebacinales	366502	S	17	0	17	0.00023
+uncultured Agaricomycetes	253819	S	19	0	19	0.00025
+uncultured Basidiomycota	175244	S	300	0	300	0.00398
+Melampsora larici-populina	203908	S	11	0	11	0.00015
+Colletotrichum higginsianum	80884	S	10	0	10	0.00013
+Neurospora crassa	5141	S	14	0	14	0.00019
+Leptosphaeria maculans	5022	S	23	0	23	0.00030
+Parastagonospora nodorum	13684	S	16	0	16	0.00021
+Aspergillus heteromorphus	51019	S	33	0	33	0.00044
+Penicillium rubens	1108849	S	18	0	18	0.00024
+Babjeviella inositovora	45609	S	59	0	59	0.00078
+Kluyveromyces marxianus	4911	S	10	0	10	0.00013
+[Candida] auris	498019	S	26	0	26	0.00034
+Pichia kudriavzevii	4909	S	16	0	16	0.00021
+Schizosaccharomyces japonicus	4897	S	11	0	11	0.00015
+uncultured Ascomycota	175243	S	15	0	15	0.00020
+uncultured fungus	175245	S	864	0	864	0.01146
+uncultured Glomus	231055	S	13	0	13	0.00017
+uncultured Glomeromycotina	241622	S	12	0	12	0.00016
+fungal sp.	1709941	S	26	0	26	0.00034
+Homo sapiens	9606	S	41334	0	41334	0.54812
+Mus musculus	10090	S	12	0	12	0.00016
+Geotrypetes seraphini	260995	S	16	0	16	0.00021
+Salarias fasciatus	181472	S	65	0	65	0.00086
+Oryzias latipes	8090	S	20	0	20	0.00027
+Cynoglossus semilaevis	244447	S	35	0	35	0.00046
+Anabas testudineus	64144	S	10	0	10	0.00013
+Salmo trutta	8032	S	19	0	19	0.00025
+Drosophila hydei	7224	S	52	0	52	0.00069
+Drosophila simulans	7240	S	18	0	18	0.00024
+Osmia bicornis	1437190	S	38	0	38	0.00050
+Spirometra erinaceieuropaei	99802	S	44	0	44	0.00058
+uncultured eukaryote	100272	S	660	0	660	0.00875
+uncultured marine eukaryote	203449	S	15	0	15	0.00020
+Brassica rapa	3711	S	33	0	33	0.00044
+Brassica oleracea	3712	S	11	0	11	0.00015
+Gossypium raimondii	29730	S	11	0	11	0.00015
+Vigna angularis	3914	S	13	0	13	0.00017
+Capsicum annuum	4072	S	11	0	11	0.00015
+Beta vulgaris	161934	S	12	0	12	0.00016
+Oryza sativa	4530	S	39	0	39	0.00052
+Nymphaea colorata	210225	S	23	0	23	0.00030
+Trypanosoma cruzi	5693	S	34	0	34	0.00045
+Moraxella osloensis	34062	S	76	0	76	0.00101
+uncultured bacterium	77133	S	23	0	23	0.00030
