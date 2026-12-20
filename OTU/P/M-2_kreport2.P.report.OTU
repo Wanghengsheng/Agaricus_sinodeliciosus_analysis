@@ -1,0 +1,27 @@
+d_Eukaryota	145926
+d_Eukaryota|d_Fungi	95758
+d_Eukaryota|d_Fungi|p_Basidiomycota	94170
+d_Eukaryota|d_Fungi|p_Ascomycota	1409
+d_Eukaryota|d_Fungi|p_Mucoromycota	107
+d_Eukaryota|d_Fungi|p_Chytridiomycota	45
+d_Eukaryota|d_Fungi|p_Zoopagomycota	27
+d_Eukaryota|d_Metazoa	48602
+d_Eukaryota|d_Metazoa|p_Chordata	47929
+d_Eukaryota|d_Metazoa|p_Arthropoda	397
+d_Eukaryota|d_Metazoa|p_Nematoda	18
+d_Eukaryota|d_Metazoa|p_Mollusca	45
+d_Eukaryota|d_Metazoa|p_Annelida	11
+d_Eukaryota|d_Metazoa|p_Gastrotricha	10
+d_Eukaryota|d_Metazoa|p_Platyhelminthes	71
+d_Eukaryota|d_Metazoa|p_Xenacoelomorpha	10
+d_Eukaryota|d_Metazoa|p_Cnidaria	93
+d_Eukaryota|d_Metazoa|p_Porifera	18
+d_Eukaryota|d_Viridiplantae	1400
+d_Eukaryota|d_Viridiplantae|p_Streptophyta	1400
+d_Eukaryota|p_Euglenozoa	130
+d_Eukaryota|p_Apicomplexa	25
+d_Eukaryota|p_Ciliophora	11
+d_Bacteria	104
+d_Bacteria|p_Actinobacteria	42
+d_Bacteria|p_Proteobacteria	41
+d_Bacteria|p_Candidatus Saccharibacteria	21
