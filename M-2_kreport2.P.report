@@ -1,0 +1,43 @@
+100.00	146030	0	R	1	root
+100.00	146030	0	R1	131567	  cellular organisms
+99.93	145926	0	D	2759	    Eukaryota
+98.86	144360	0	D1	33154	      Opisthokonta
+65.57	95758	0	K	4751	        Fungi
+65.45	95579	0	K1	451864	          Dikarya
+64.49	94170	94170	P	5204	            Basidiomycota
+0.96	1409	1409	P	4890	            Ascomycota
+0.12	179	0	K1	112252	          Fungi incertae sedis
+0.07	107	107	P	1913637	            Mucoromycota
+0.03	45	0	P	4761	            Chytridiomycota
+0.02	27	27	P	1913638	            Zoopagomycota
+33.28	48602	0	K	33208	        Metazoa
+33.27	48584	0	K1	6072	          Eumetazoa
+33.21	48491	0	K2	33213	            Bilateria
+32.82	47929	0	K3	33511	              Deuterostomia
+32.82	47929	47929	P	7711	                Chordata
+0.33	481	0	K3	33317	              Protostomia
+0.28	415	0	K4	1206794	                Ecdysozoa
+0.27	397	0	K5	88770	                  Panarthropoda
+0.27	397	397	P	6656	                    Arthropoda
+0.01	18	0	P	6231	                  Nematoda
+0.05	66	0	K4	1206795	                Lophotrochozoa
+0.03	45	0	P	6447	                  Mollusca
+0.01	11	0	P	6340	                  Annelida
+0.01	10	0	P	33313	                  Gastrotricha
+0.05	71	0	P	6157	              Platyhelminthes
+0.01	10	10	P	1312402	              Xenacoelomorpha
+0.06	93	0	P	6073	            Cnidaria
+0.01	18	0	P	6040	          Porifera
+0.96	1400	0	K	33090	      Viridiplantae
+0.96	1400	1400	P	35493	        Streptophyta
+0.09	130	0	P	33682	      Euglenozoa
+0.02	36	0	D1	33630	      Alveolata
+0.02	25	0	P	5794	        Apicomplexa
+0.01	11	11	P	5878	        Ciliophora
+0.07	104	0	D	2	    Bacteria
+0.03	42	0	D1	1783272	      Terrabacteria group
+0.03	42	0	P	201174	        Actinobacteria
+0.03	41	0	P	1224	      Proteobacteria
+0.01	21	0	D1	2323	      unclassified Bacteria
+0.01	21	0	D2	1783234	        Bacteria candidate phyla
+0.01	21	0	P	95818	          Candidatus Saccharibacteria
