@@ -1,0 +1,48 @@
+Workflow: software and main parameters
+=====================================
+Step 1  Read trimming
+        Software: fastp
+        Command:  fastp -i raw/<sample>.R1.fq.gz -I raw/<sample>.R2.fq.gz
+                        -o clean/<sample>.1.fq -O clean/<sample>.2.fq
+                        -q 20 -u 50 -l 40 -n 7 -e 20 -3 --thread 16
+        Input:    raw paired-end transcriptome reads (<sample>.R1.fq.gz, .R2.fq.gz)
+
+Step 2  rRNA read extraction ("序列拆分")
+        Software: SortMeRNA
+        Command:  sortmerna --index 0 --threads 24
+                        --ref <rRNA_database> ... (8 databases, see below)
+                        --workdir index
+                        --reads clean/<sample>.1.fq --reads clean/<sample>.2.fq
+                        --aligned NR/<sample>_rRNA --other NR/<sample>_clean
+                        --paired_in --fastx --out2
+        Databases (8): silva-bac-16s-id90, silva-bac-23s-id98, silva-arc-16s-id95,
+                        silva-arc-23s-id98, silva-euk-18s-id95, silva-euk-28s-id98,
+                        rfam-5s-database-id98, rfam-5.8s-database-id98
+        Output:   NR/<sample>_rRNA  (rRNA reads) and NR/<sample>_clean (other reads)
+
+Step 3  Taxonomic classification
+        Software: Kraken2
+        Command:  kraken2 --db /data2/database/kraken2-db --threads 24
+                        --report kreport2/<sample>_kreport2
+                        --paired <sample>_1.fq <sample>_2.fq > kraken2/<sample>.kraken2
+        Input:    the SortMeRNA rRNA pairs (R1/R2); supplied as <sample>_1.fq, <sample>_2.fq
+                  in a separate folder (here nr_seq/)
+        Output:   kreport2/<sample>_kreport2 (report); per-read output deleted after the run
+        Database: /data2/database/kraken2-db (path written in the script). That path is no
+                  longer present on our server; the corresponding build is
+                  /data2/database/kraken2-db-han (193 GB; hash.k2d dated 2025-10-03;
+                  seqid2taxid.map 1.17 GB; taxo.k2d 166 MB). Composition of the database is
+                  not recorded in the delivered files and it is not redistributed here.
+
+Not used for the results
+        Bracken (run by the same delivered script but not used in the final analysis):
+          bracken -d . -i kreport2/<sample>_kreport2 -o bracken/<rank>/... -w ...                   -r 100 -l <S|G|P|O|F|D|C> -t 10
+          kmer distribution built with kmer2read_distr -k 35 -l 100 -t 40 and
+          generate_kmer_distribution.py -> database100mers.kmer_distrib
+        kreport2mpa.py converted the Bracken reports into OTU tables.
+
+Versions
+        Kraken2: version noted in the header of 001.micro_run.sh = 2.0.8
+                 (binary on our server when checked: Kraken2 2.17.1)
+        fastp, SortMeRNA: versions not recorded in the delivered files/logs
+        Compute: CentOS 7, 80 CPU cores, ~1 TB RAM; 16-40 threads as in the scripts
