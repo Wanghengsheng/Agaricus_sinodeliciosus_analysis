@@ -1,0 +1,3 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Eukaryota	2759	D	169393	0	169393	0.99617
+Bacteria	2	D	652	0	652	0.00383
